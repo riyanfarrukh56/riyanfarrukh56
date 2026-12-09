@@ -75,10 +75,11 @@ Hi! I'm **Riyan Farrukh**, an aspiring Cybersecurity enthusiast from Pakistan �
   <img src="https://streak-stats.demolab.com?user=riyanfarrukh56&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
 
-### 📈 Contribution Activity Graph
+
+## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=riyanfarrukh56&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
+  <img src="https://streak-stats.demolab.com?user=riyanfarrukh56&theme=tokyonight&hide_border=true" width="80%" alt="GitHub Streak"/>
 </p>
 
 ---
