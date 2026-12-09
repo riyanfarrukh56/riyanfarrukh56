@@ -1,22 +1,122 @@
-<h1 align="center">Hi 👋, I'm Riyan Farrukh</h1>
-<h3 align="center">A passionate Cyber Security from Pakistan</h3>
+ 
+<!-- ===================================================== -->
+<!--                 RIYAN FARRUKH                         -->
+<!-- ===================================================== -->
 
-- 🔭 I’m currently working on **Networking**
+<div align="center">
 
-- 🌱 I’m currently learning **Python & Networking**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=RIYAN%20FARRUKH&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20%7C%20Networking%20%7C%20Developer&descAlignY=55&descSize=17" width="100%" />
 
-- 👨‍💻 All of my projects are available at [https://github.com/riyanfarrukh56](https://github.com/riyanfarrukh56)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+Cybersecurity+Enthusiast;Learning+Networking+%26+Python;Exploring+the+World+of+Technology;Building+Projects+and+Learning+Every+Day" alt="Typing SVG" />
 
-- 💬 Ask me about **Cyber Security**
+</div>
 
-- 📫 How to reach me **riyanfarrukh56@gmail.com**
+---
 
-- 📄 Know about my experiences [https://github.com/riyanfarrukh56/My-Personal-Protofolio](https://github.com/riyanfarrukh56/My-Personal-Protofolio)
+## 👨‍💻 About Me
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/riyan-farrukh-20a3a4441/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/riyan-farrukh-20a3a4441/" height="30" width="40" /></a>
+Hi! I'm **Riyan Farrukh**, an aspiring Cybersecurity enthusiast from Pakistan 🇵🇰 with a passion for technology, networking, and software development.
+
+- 🔭 Currently working on **Networking and Cybersecurity fundamentals**
+- 🌱 Currently learning **Python, Networking, and Cybersecurity**
+- 🛡️ Interested in **Network Security, Ethical Hacking, and Information Security**
+- 💻 Exploring software development and building practical projects
+- 🎯 Goal: To become a skilled Cybersecurity professional
+- 📫 Reach me at: **[riyanfarrukh56@gmail.com](mailto:riyanfarrukh56@gmail.com)**
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/riyanfarrukh56">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/riyan-farrukh-20a3a4441/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:riyanfarrukh56@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+---
+
+## 🛠️ Languages and Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,python,cpp,cs,mongodb,mysql,git,figma,flutter&perline=6" alt="Languages and Tools"/>
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=riyanfarrukh56&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" alt="GitHub Statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riyanfarrukh56&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
+</p>
+
+### ⭐ Public Repository Overview
+
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Friyanfarrukh56&query=%24.public_repos&label=Public%20Repositories&color=blue&style=for-the-badge&logo=github" alt="Public Repositories"/>
+</p>
+
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=riyanfarrukh56&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
+
+### 📈 Contribution Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=riyanfarrukh56&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/riyanfarrukh56/My-Personal-Protofolio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=riyanfarrukh56&repo=My-Personal-Protofolio&theme=tokyonight&hide_border=true" alt="Personal Portfolio Project"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/riyanfarrukh56?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20All%20Projects-View%20Repositories-2ea44f?style=for-the-badge&logo=github" alt="Explore Repositories"/>
+  </a>
+</p>
+
+---
+
+## 🎯 Current Learning Focus
+
+- 🌐 Computer Networking
+- 🔐 Cybersecurity Fundamentals
+- 🐍 Python Programming
+- 🛡️ Network Security
+- 💻 Practical Software Development
+
+---
+
+## 💬 A Quote I Believe In
+
+<p align="center">
+  <i>"The more you learn, the more you realize how much there is to learn."</i>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=riyanfarrukh56&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
+</p>
+
+<h3 align="center">Thanks for visiting my profile! 🚀</h3>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" alt="Footer"/>
+</p>
