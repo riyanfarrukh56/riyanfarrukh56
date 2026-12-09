@@ -84,17 +84,20 @@ Hi! I'm **Riyan Farrukh**, an aspiring Cybersecurity enthusiast from Pakistan ğŸ
 
 ---
 
+
 ## ğŸš€ Featured Projects
 
 <p align="center">
   <a href="https://github.com/riyanfarrukh56/My-Personal-Protofolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=riyanfarrukh56&repo=My-Personal-Protofolio&theme=tokyonight&hide_border=true" alt="Personal Portfolio Project"/>
+    <img src="https://img.shields.io/badge/Personal%20Portfolio-Visit%20Project-2563EB?style=for-the-badge&logo=github" alt="Personal Portfolio"/>
   </a>
 </p>
 
 <p align="center">
+  Explore my repositories and follow my journey as I learn and build new projects.
+
   <a href="https://github.com/riyanfarrukh56?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Projects-View%20Repositories-2ea44f?style=for-the-badge&logo=github" alt="Explore Repositories"/>
+    <img src="https://img.shields.io/badge/View%20All%20Repositories-181717?style=for-the-badge&logo=github" alt="All Repositories"/>
   </a>
 </p>
 
