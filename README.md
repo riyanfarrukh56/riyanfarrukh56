@@ -50,12 +50,18 @@ Hi! I'm **Riyan Farrukh**, an aspiring Cybersecurity enthusiast from Pakistan �
 
 ---
 
+
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=riyanfarrukh56&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" alt="GitHub Statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riyanfarrukh56&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=riyanfarrukh56&theme=tokyonight" width="100%" alt="GitHub Profile Summary"/>
 </p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=riyanfarrukh56&theme=tokyonight" height="180" alt="GitHub Statistics"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=riyanfarrukh56&theme=tokyonight" height="180" alt="Top Languages"/>
+</p>
+
 
 ### ⭐ Public Repository Overview
 
